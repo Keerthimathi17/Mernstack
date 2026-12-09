@@ -1,0 +1,27 @@
+ .nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    background-color: rgb(80, 23, 80);
+    padding-top: 10px;
+    padding-bottom: 10px;
+  
+}
+.list{
+    list-style: none;
+    background-color: rgb(174, 99, 174);
+    padding: 5px;
+    color:white;
+    border-radius: 10px;
+}
+.heading{
+    color: white;
+    padding: 5px;
+   
+
+}
+.list:hover{
+    background-color: white;
+    color: black;
+    cursor: pointer;
+}
