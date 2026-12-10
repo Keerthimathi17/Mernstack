@@ -6,7 +6,7 @@
   "author": "",
   "type": "commonjs",
   "main": "index.js",
-  "scripts": {
+ "scripts": {
     "test": "jest --runInBand",
     "dev": "nodemon Server.js",
     "start": "node Server.js"
