@@ -8,9 +8,10 @@ const connectDB = require('./config/db')
 
 const io = new Server(server,{
     cors:{
-        origin:'https://mernstack-nu-lovat.vercel.app',
-        methods :['GET','POST'],
-        credentials:true
+        origin:true,
+        methods :['GET','POST','PUT','DELETE'],
+        credentials:true,
+        allowedHeaders:["Content-Type" , "Authorization"]
 
     }
 })
